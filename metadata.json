@@ -1,0 +1,6 @@
+{
+  "name": "Smart School Hub",
+  "description": "A comprehensive learner management and parent communication mobile application with academic tracking, homework submission, fee balances, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
